@@ -1,0 +1,3 @@
+{"level":"ERROR","location":"[get_call:164] fyersModel","message":{"API":"/history","Error":{"code":-16,"message":"Could not authenticate the user","s":"error"}},"timestamp":"2026-02-26 21:15:33,647+0530","service":"FyersAPI"}
+{"level":"ERROR","location":"[get_call:164] fyersModel","message":{"API":"/history","Error":{"code":-16,"message":"Could not authenticate the user","s":"error"}},"timestamp":"2026-02-26 21:15:34,456+0530","service":"FyersAPI"}
+{"level":"ERROR","location":"[get_call:164] fyersModel","message":{"API":"/history","Error":{"code":-16,"message":"Could not authenticate the user","s":"error"}},"timestamp":"2026-02-26 21:15:35,620+0530","service":"FyersAPI"}

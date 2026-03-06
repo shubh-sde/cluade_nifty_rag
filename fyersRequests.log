@@ -1,0 +1,3 @@
+{"level":"DEBUG","location":"[get_call:158] fyersModel","message":{"Status Code":401,"API":"/history"},"timestamp":"2026-02-26 21:15:33,646+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[get_call:158] fyersModel","message":{"Status Code":401,"API":"/history"},"timestamp":"2026-02-26 21:15:34,455+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[get_call:158] fyersModel","message":{"Status Code":401,"API":"/history"},"timestamp":"2026-02-26 21:15:35,619+0530","service":"FyersAPIRequest"}
